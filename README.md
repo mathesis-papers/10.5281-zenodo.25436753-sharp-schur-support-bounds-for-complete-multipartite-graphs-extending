@@ -5,13 +5,15 @@
 Extending Newton's answer (24 November 2026, Theorem 4.2) to Kravitz's Schur question (arXiv:2606.10176v2, §1.2, p. 2), we pass from a negative coefficient for each nonhook to simultaneous negative coefficients on one graph. For a complete r-partite graph with nonempty parts, at most r! Schur coefficients indexed by partitions of length r are nonzero. Equality holds exactly when consecutive part sizes in decreasing order differ by at least r. For r ≥ 2 equality gives r!/2 coefficients of each sign, all of absolute value one. On r² vertices, averaging blocks of the odd staircase gives 2^(r−1) distinct indices with explicit signs.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25436754](https://doi.org/10.5281/zenodo.25436754)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25436753](https://doi.org/10.5281/zenodo.25436753)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [kravitz-2026-nonhook-chromatic-schur](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kravitz-2026-nonhook-chromatic-schur?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/kravitz-2026-nonhook-chromatic-schur?version=1
+Haobo Ma, Wenlin Zhang (2026). Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question. Mathesis, version 1. https://doi.org/10.5281/zenodo.25436754
 
 ## Statement progress
 
