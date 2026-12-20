@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76355,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8c6f5a04b235f82156928e54d4f0666e0e248d9cf4399db7ae2fc39811ccfd0d",
+      "sha256": "8c6f5a04b235f82156928e54d4f0666e0e248d9cf4399db7ae2fc39811ccfd0d"
+    },
+    "source": {
+      "bytes": 8707,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "05d02d6ea1f55f565ef2687f18c48102f0ff0d58e15fb7e16e4a9e51b996bd05",
+      "sha256": "05d02d6ea1f55f565ef2687f18c48102f0ff0d58e15fb7e16e4a9e51b996bd05"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending Newton's answer (24 November 2026, Theorem 4.2) to Kravitz's Schur question (arXiv:2606.10176v2, §1.2, p. 2), we pass from a negative coefficient for each nonhook to simultaneous negative coefficients on one graph. For a complete r-partite graph with nonempty parts, at most r! Schur coefficients indexed by partitions of length r are nonzero. Equality holds exactly when consecutive part sizes in decreasing order differ by at least r. For r ≥ 2 equality gives r!/2 coefficients of each sign, all of absolute value one. On r² vertices, averaging blocks of the odd staircase gives 2^(r−1) distinct indices with explicit signs.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "6028c3dfdeea628cc7422194d942156322b89ece",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/6028c3dfdeea628cc7422194d942156322b89ece/D5/S3/Combinatorics/Graph/Chromatic/KravitzNonhook/Result.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76355,
+      "sha256": "8c6f5a04b235f82156928e54d4f0666e0e248d9cf4399db7ae2fc39811ccfd0d",
+      "url": "/api/v1/collected-papers/kravitz-2026-nonhook-chromatic-schur/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T02:51:35.277996559Z",
+    "record": "kravitz-2026-nonhook-chromatic-schur",
+    "repository_name": "10.5281-zenodo.25436753-sharp-schur-support-bounds-for-complete-multipartite-graphs-extending",
+    "source": {
+      "bytes": 8707,
+      "sha256": "05d02d6ea1f55f565ef2687f18c48102f0ff0d58e15fb7e16e4a9e51b996bd05",
+      "url": "/api/v1/collected-papers/kravitz-2026-nonhook-chromatic-schur/files/source?version=1"
+    },
+    "title": "Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T02:51:35.277996559Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "kravitz-2026-nonhook-chromatic-schur"
+  }
+}

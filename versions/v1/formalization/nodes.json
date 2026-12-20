@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:kravitz-2026-nonhook-chromatic-schur:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "6028c3dfdeea628cc7422194d942156322b89ece",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6028c3dfdeea628cc7422194d942156322b89ece/D5/S3/Combinatorics/Graph/Chromatic/KravitzNonhook/Result.lean"
+      },
+      "lineage": "collected:kravitz-2026-nonhook-chromatic-schur:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kravitz-2026-nonhook-chromatic-schur",
+      "scope": "in_scope",
+      "statement": "For $r\\ge1$, $|\\mathcal S_\\mu|\\le r!$, with equality if and only if\n$\\mu_i-\\mu_{i+1}\\ge r$ for all $i<r$. In the equality case the indices are\n\\[\n \\lambda_i=\\mu_i+i-\\sigma(i)\\qquad (1\\le i\\le r,\\ \\sigma\\in S_r),\n\\]\nwhere $S_r$ denotes the symmetric group. The corresponding coefficient\nis $\\operatorname{sgn}(\\sigma)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question",
+      "toolchain": null,
+      "version": 1,
+      "work": "kravitz-2026-nonhook-chromatic-schur"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:kravitz-2026-nonhook-chromatic-schur:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6028c3dfdeea628cc7422194d942156322b89ece",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6028c3dfdeea628cc7422194d942156322b89ece/D5/S3/Combinatorics/Graph/Chromatic/KravitzNonhook/Result.lean"
+      },
+      "lineage": "collected:kravitz-2026-nonhook-chromatic-schur:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kravitz-2026-nonhook-chromatic-schur",
+      "scope": "in_scope",
+      "statement": "For $r\\ge2$, full support of size $r!$ gives $r!/2$ negative coefficients\nat length $r$. The smallest order of a complete $r$-partite graph attaining\nfull support is $r+r\\binom r2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question",
+      "toolchain": null,
+      "version": 1,
+      "work": "kravitz-2026-nonhook-chromatic-schur"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:kravitz-2026-nonhook-chromatic-schur:1:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "6028c3dfdeea628cc7422194d942156322b89ece",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6028c3dfdeea628cc7422194d942156322b89ece/D5/S3/Combinatorics/Graph/Chromatic/KravitzNonhook/Result.lean"
+      },
+      "lineage": "collected:kravitz-2026-nonhook-chromatic-schur:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kravitz-2026-nonhook-chromatic-schur",
+      "scope": "in_scope",
+      "statement": "Cut after every $k$ with $\\sum_{i\\le k}(\\mu_i-\\lambda_i)=0$.\nFor the resulting consecutive blocks $I$,\n\\[\n [s_\\lambda]X_{K_\\mu}=M(\\mu)\\prod_I C(\\lambda_I,\\mu_I).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question",
+      "toolchain": null,
+      "version": 1,
+      "work": "kravitz-2026-nonhook-chromatic-schur"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:kravitz-2026-nonhook-chromatic-schur:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6028c3dfdeea628cc7422194d942156322b89ece",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6028c3dfdeea628cc7422194d942156322b89ece/D5/S3/Combinatorics/Graph/Chromatic/KravitzNonhook/Result.lean"
+      },
+      "lineage": "collected:kravitz-2026-nonhook-chromatic-schur:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kravitz-2026-nonhook-chromatic-schur",
+      "scope": "in_scope",
+      "statement": "Let $\\mu=(2r-1,2r-3,\\ldots,1)$ for $r\\ge1$. Split its rows into\nconsecutive blocks of lengths $d_1,\\ldots,d_t$ and replace each entry\nby its block mean to form $\\lambda$. Then\n\\[\n [s_\\lambda]X_{K_\\mu}=(-1)^{\\sum_j\\binom{d_j}{2}}.\n\\]\nThis gives $2^{r-1}$ distinct indices on $r^2$ vertices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question",
+      "toolchain": null,
+      "version": 1,
+      "work": "kravitz-2026-nonhook-chromatic-schur"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:kravitz-2026-nonhook-chromatic-schur:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6028c3dfdeea628cc7422194d942156322b89ece",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6028c3dfdeea628cc7422194d942156322b89ece/D5/S3/Combinatorics/Graph/Chromatic/KravitzNonhook/Result.lean"
+      },
+      "lineage": "collected:kravitz-2026-nonhook-chromatic-schur:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kravitz-2026-nonhook-chromatic-schur",
+      "scope": "in_scope",
+      "statement": "Suppose $\\mu$ comes from $\\lambda$ by adding one to the first row\nand subtracting one from the last row of each of several disjoint\nintervals of length at least two, retaining partition order and length.\nIn Proposition~\\ref{cuts} each such interval contributes the signed sum\nover matchings of adjacent rows that produce its target multiset.\nA matched pair $(a,b)$ becomes $(a+1,b-1)$ and each edge contributes\na factor $-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question",
+      "toolchain": null,
+      "version": 1,
+      "work": "kravitz-2026-nonhook-chromatic-schur"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:kravitz-2026-nonhook-chromatic-schur:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "6028c3dfdeea628cc7422194d942156322b89ece",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/6028c3dfdeea628cc7422194d942156322b89ece/D5/S3/Combinatorics/Graph/Chromatic/KravitzNonhook/Result.lean"
+      },
+      "lineage": "collected:kravitz-2026-nonhook-chromatic-schur:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "kravitz-2026-nonhook-chromatic-schur",
+      "scope": "in_scope",
+      "statement": "Every nonhook $\\lambda$ of size $n$ and length $r$ has a connected\n$n$-vertex witness with negative coefficient and maximum possible\nchromatic number $r$. Hooks are exactly the universally nonnegative indices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp Schur support bounds for complete multipartite graphs: Extending Newton's answer to Kravitz's nonhook Schur question",
+      "toolchain": null,
+      "version": 1,
+      "work": "kravitz-2026-nonhook-chromatic-schur"
+    }
+  ]
+}
